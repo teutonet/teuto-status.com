@@ -1,0 +1,14 @@
+{
+  "is": "issue",
+  "title": "Wartungsarbeiten Kundenportal",
+  "body": "\u003cp\u003eAm Donnerstag, den 10.12.2026, werden von 07:00 bis 08:30 Uhr Wartungsarbeiten am Kundenportal durchgeführt.\u003c/p\u003e\n\u003cp\u003eBitte planen Sie das gesamte Wartungsfenster als Ausfallzeit ein. In diesem Zeitraum ist das Kundenportal nicht oder nur eingeschränkt erreichbar. Folgende Funktionen stehen dann nicht zur Verfügung:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003eLogin in das Kundenportal\u003c/li\u003e\n\u003cli\u003eÄnderung von Kundendaten\u003c/li\u003e\n\u003cli\u003eAnlegen, Anpassen oder Ändern von Kubernetes-Clustern\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eBestehende Kubernetes-Cluster und die darauf laufenden Workloads sind nicht betroffen und laufen ohne Einschränkungen weiter.\u003c/p\u003e\n\u003cp\u003eWir empfehlen, geplante Änderungen an Clustern oder Kundendaten vor oder nach dem Wartungsfenster durchzuführen. Sobald die Arbeiten abgeschlossen sind, aktualisieren wir diese Meldung.\u003c/p\u003e\n",
+  "createdAt": "2026-12-10 07:00:00 +0000 UTC",
+  "lastMod": "2026-12-10 07:00:00 +0000 UTC",
+  "permalink": "https://teuto-status.com/issues/2026-12-07-kundenportal/",
+  "severity": "notice",
+  "resolved": true,
+  "informational": false,
+  "resolvedAt": "2026-12-10 08:30:00",
+  "affected": ["kundenportal.teuto.net"],
+  "filename": "2026-12-07-kundenportal.md"
+}
